@@ -3,10 +3,7 @@ const users = [
     { id: 2, username: 'alumno', password: 'password1', creditCard: '4532-0000-0000-0000' }
 ];
 
-exports.vulnerable = (req, res) => {
-    // Todos los datos sensibles
-    res.json(users);
-};
+
 
 exports.safe = (req, res) => {
     // Filtra los datos antes de enviarlos
