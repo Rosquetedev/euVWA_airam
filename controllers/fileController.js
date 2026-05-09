@@ -64,29 +64,3 @@ res.send(`
 
 `);
 };
-
-exports.safe = (req, res) => {
-
-const allowed = ["fichero_public.txt"];
-
-const file = req.body.file;
-
-if (!allowed.includes(file)) {
-
-return res.send("Archivo no permitido");
-}
-
-const filePath = path.join(__dirname, "../files", file);
-
-const content = fs.readFileSync(filePath, "utf8");
-
-res.send(`
-
-<link rel="stylesheet" href="/style.css">
-
-<h1>File Content</h1>
-
-<pre>${content}</pre>
-
-`);
-};

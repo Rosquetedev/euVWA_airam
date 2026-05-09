@@ -3,6 +3,6 @@ const router = express.Router();
 const controller = require("../controllers/configController");
 
 router.get("/error", controller.vulnerable);
-router.get("/error-safe", controller.safe);
+
 
 module.exports = router;

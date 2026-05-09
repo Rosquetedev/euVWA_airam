@@ -24,44 +24,44 @@ app.get("/", (req, res) => {
         <ul>
             <li><a href="/xss/reflected">Reflected XSS</a></li>
             <li><a href="/xss/stored">Stored XSS</a></li>
-            <li><a href="/xss/reflected-safe">Reflected XSS (safe)</a></li>
-            <li><a href="/xss/stored-safe">Stored XSS (safe)</a></li>
+            
+            
         </ul>
 
         <h2>3. Command Execution</h2>
         <ul>
             <li><a href="/cmd">Command Execution</a></li>
-            <li><a href="/cmd-safe">Command Execution (safe)</a></li>
+            
         </ul>
 
         <h2>4. File Inclusion / Path Traversal</h2>
         <ul>
             <li><a href="/file">File Viewer</a></li>
-            <li><a href="/file-safe">File Viewer (safe)</a></li>
+            
         </ul>
 
         <h2>5. SQL Injection</h2>
         <ul>
             <li><a href="/sql">Login SQLi</a></li>
-            <li><a href="/sql-safe">Login SQLi (safe)</a></li>
+            
         </ul>
 
         <h2>6. Broken Access Control</h2>
         <ul>
             <li><a href="/admin">Panel Admin</a></li>
-            <li><a href="/admin-safe">Panel Admin (safe)</a></li>
+            
         </ul>
 
         <h2>7. Sensitive Data Exposure</h2>
         <ul>
             <li><a href="/api/users">User API</a></li>
-            <li><a href="/api/users-safe">User API (safe)</a></li>
+            
         </ul>
 
         <h2>8. Security Misconfiguration</h2>
         <ul>
             <li><a href="/error">Crash Server</a></li>
-            <li><a href="/error-safe">Crash Server (safe)</a></li>
+            
         </ul>
     `);
 });

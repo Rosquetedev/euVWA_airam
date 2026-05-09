@@ -56,27 +56,3 @@ res.send(`
 `);
 };
 
-exports.safe = (req, res) => {
-
-const host = req.body.host;
-
-if (!/^[a-zA-Z0-9.-]+$/.test(host)) {
-
-return res.send("Host inválido");
-}
-
-exec("ping -c 1 " + host, (err, stdout) => {
-
-res.send(`
-
-<link rel="stylesheet" href="/style.css">
-
-<h1>Resultado</h1>
-
-<pre>${stdout}</pre>
-
-<a href="/cmd-safe">Back</a>
-
-`);
-});
-};

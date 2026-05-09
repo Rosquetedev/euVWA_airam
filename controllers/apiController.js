@@ -8,8 +8,3 @@ exports.vulnerable = (req, res) => {
     res.json(users);
 };
 
-exports.safe = (req, res) => {
-    // Filtra los datos antes de enviarlos
-    const safeUsers = users.map(u => ({ id: u.id, username: u.username }));
-    res.json(safeUsers);
-};
